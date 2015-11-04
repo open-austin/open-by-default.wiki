@@ -5,14 +5,13 @@
 * Any data collected by, on behalf off a city is available to open data request
 * ask demographic questions.
 
+**[Austin Open Data Resolution](http://www.ci.austin.tx.us/edims/document.cfm?id=161941)**
 **Go back to old resolution**
-**Mateo add link here**
 * See what it does. Not binding, just a resolution
 * What are specific things we'd want to tweek in the resolution.
 * Turn the resolution into an ordinance.
 * Departments don't have to release data if the City Manager gives them an exemption.
 
-**[Austin Open Data Resolution](http://www.ci.austin.tx.us/edims/document.cfm?id=161941)**
 
 **Chapter 552 of Texas Government Code**
 * What is and isn't public record.
