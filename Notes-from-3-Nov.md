@@ -6,11 +6,13 @@
 * ask demographic questions.
 
 **[Austin Open Data Resolution](http://www.ci.austin.tx.us/edims/document.cfm?id=161941)**
+
 **Go back to old resolution**
 * See what it does. Not binding, just a resolution
 * What are specific things we'd want to tweek in the resolution.
 * Turn the resolution into an ordinance.
 * Departments don't have to release data if the City Manager gives them an exemption.
+* Standing law doesn't make sense anymore.
 
 
 **Chapter 552 of Texas Government Code**
