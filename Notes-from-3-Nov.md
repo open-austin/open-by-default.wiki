@@ -6,6 +6,7 @@
 * ask demographic questions.
 
 **Go back to old resolution**
+**Mateo add link here**
 * See what it does. Not binding, just a resolution
 * What are specific things we'd want to tweek in the resolution.
 * Turn the resolution into an ordinance.
