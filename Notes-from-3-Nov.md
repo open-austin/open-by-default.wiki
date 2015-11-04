@@ -12,6 +12,8 @@
 * Turn the resolution into an ordinance.
 * Departments don't have to release data if the City Manager gives them an exemption.
 
+**[Austin Open Data Resolution](http://www.ci.austin.tx.us/edims/document.cfm?id=161941)**
+
 **Chapter 552 of Texas Government Code**
 * What is and isn't public record.
 * [http://www.statutes.legis.state.tx.us/Docs/GV/htm/GV.552.htm](http://www.statutes.legis.state.tx.us/Docs/GV/htm/GV.552.htm)
