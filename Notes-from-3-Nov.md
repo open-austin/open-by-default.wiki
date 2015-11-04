@@ -1,0 +1,13 @@
+**Survey data propriety**. 
+* Should be open by default. Longitudinal data
+* Any data collected by, on behalf off a city is available to open data request
+* ask demographic questions.
+
+**Go back to old resolution**
+* See what it does. Not binding, just a resolution
+* What are specific things we'd want to tweek in the resolution.
+* Turn the resolution into an ordinance.
+* Departments don't have to release data if the City Manager gives them an exemption.
+
+**Chapter 277 of Texas Government Code**
+* What is and isn't public record.
