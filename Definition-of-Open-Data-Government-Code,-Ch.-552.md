@@ -12,7 +12,7 @@ Sec. 552.002.  DEFINITION OF PUBLIC INFORMATION; MEDIA CONTAINING PUBLIC INFORMA
 
 (3)  by an individual officer or employee of a governmental body in the officer's or employee's official capacity and the information pertains to official business of the governmental body.
 
-(a-1)  Information is in connection with the transaction of official business if the information is created by, transmitted to, received by, or maintained by an officer or employee of the governmental body in the officer's or employee's official capacity, or a person or entity performing official business or a governmental function on behalf of a governmental body, and pertains to official business of the governmental body.
+(a-1)  Information is in connection with the transaction of official business if the **information is created by, transmitted to, received by, or maintained by an officer or employee of the governmental body in the officer's or employee's official capacity, or a person or entity performing official business or a governmental function on behalf of a governmental body, and pertains to official business of the governmental body.**
 
 (a-2)  The definition of "public information" provided by Subsection (a) applies to and includes any electronic communication created, transmitted, received, or maintained on any device if the communication is in connection with the transaction of official business.
 
