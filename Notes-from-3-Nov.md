@@ -11,3 +11,9 @@
 
 **Chapter 277 of Texas Government Code**
 * What is and isn't public record.
+
+**Datasets**
+* Citizen should have input into what new data should be collected.
+* City should have 60 days (generous) to respond to any data request through Socrata portal. Open Data Request by letter of the law.
+  * Ex: Demolition permits.
+* 
