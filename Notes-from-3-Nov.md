@@ -12,7 +12,7 @@
 **Chapter 552 of Texas Government Code**
 * What is and isn't public record.
 * [http://www.statutes.legis.state.tx.us/Docs/GV/htm/GV.552.htm](http://www.statutes.legis.state.tx.us/Docs/GV/htm/GV.552.htm)
-* [Definition of Open Data Government Code, Ch. 552]
+* [Definition of Open Data Government Code, Ch. 552](Definition-of-Open-Data-Government-Code,-Ch.-552)
 
 **Datasets**
 * Citizen should have input into what new data should be collected.
