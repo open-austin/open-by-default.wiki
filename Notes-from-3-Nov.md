@@ -12,7 +12,7 @@
 * What are specific things we'd want to tweek in the resolution.
 * Turn the resolution into an ordinance.
 * Departments don't have to release data if the City Manager gives them an exemption.
-* Standing law doesn't make sense anymore.
+* Standing law doesn't make sense anymore. The thing is 5 years old and the gov structure has changed.
 
 
 **Chapter 552 of Texas Government Code**
