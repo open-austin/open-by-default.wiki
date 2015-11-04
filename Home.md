@@ -1,1 +1,5 @@
-Welcome to the open_by_default wiki!
+Welcome to the Open By Default wiki!
+
+See some general principles of our policy efforts on the [README](https://github.com/open-austin/open-by-default)
+
+Click the pages on the side panel to dig into notes and policy docs.
