@@ -1,3 +1,5 @@
+**Discussion around city politics & 10-1 background**
+
 **Survey data propriety**. 
 * Should be open by default. Longitudinal data
 * Any data collected by, on behalf off a city is available to open data request
