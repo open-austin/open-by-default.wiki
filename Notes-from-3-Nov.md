@@ -21,3 +21,6 @@
 * City should have 60 days (generous) to respond to any data request through Socrata portal. Open Data Request by letter of the law.
   * Ex: Demolition permits.
 * 
+
+**Additional Resources**
+* NYC Open Data Policy: http://www.nyc.gov/html/doitt/downloads/pdf/nyc_open_data_tsm.pdf
