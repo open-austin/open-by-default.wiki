@@ -9,8 +9,9 @@
 * Turn the resolution into an ordinance.
 * Departments don't have to release data if the City Manager gives them an exemption.
 
-**Chapter 277 of Texas Government Code**
+**Chapter 552 of Texas Government Code**
 * What is and isn't public record.
+*[](http://www.statutes.legis.state.tx.us/Docs/GV/htm/GV.552.htm)
 
 **Datasets**
 * Citizen should have input into what new data should be collected.
